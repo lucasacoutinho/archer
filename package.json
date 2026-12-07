@@ -65,6 +65,6 @@
     "@effect/tsgo": "0.74.2",
     "@effect/vitest": "4.2.1",
     "@types/node": "22.20.5",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
